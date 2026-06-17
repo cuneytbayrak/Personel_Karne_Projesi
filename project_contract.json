@@ -1,0 +1,11 @@
+{
+  "_comment": "Personel Karne Projesi (MKRP) - Flexiva Orkestrasyon Sozlesmesi v1",
+  "schema_version": 1,
+  "project_name": "Personel_Karne_MKRP",
+  "project_type": "karne",
+  "supports_modes": ["audit", "write"],
+  "default_result_file": "run_result.json",
+  "target_tables": [],
+  "required_env": ["RUN_ARTIFACT_DIR"],
+  "optional_env": ["FLEXIVA_RUN_ID"]
+}

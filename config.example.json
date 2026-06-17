@@ -1,0 +1,38 @@
+{
+    "_kurulum": "Bu dosyayi config.json olarak kopyalayin ve degerleri kendi ortaminiza gore doldurun. config.json .gitignore'dadir, Git'e atilmaz.",
+    "database": {
+        "server": "SUNUCUADI\\INSTANCE",
+        "driver": "{ODBC Driver 17 for SQL Server}",
+        "database": "VAT_DWH",
+        "trusted_connection": "yes"
+    },
+    "uretim": {
+        "vardiya_suresi_saat": 7.5
+    },
+    "karne": {
+        "kara_liste_isciler": []
+    },
+    "cikti": {
+        "karne_klasoru": "C:\\path\\to\\Personel_Karneleri"
+    },
+    "pdf": {
+        "logo_yolu": "C:\\path\\to\\logo.png",
+        "font_arial":        "C:\\Windows\\Fonts\\arial.ttf",
+        "font_arial_bold":   "C:\\Windows\\Fonts\\arialbd.ttf",
+        "font_arial_italic": "C:\\Windows\\Fonts\\ariali.ttf",
+        "margin": 20,
+        "baslik_yuksekligi": 30,
+        "renkler": {
+            "navy":       "#1A3558",
+            "blue":       "#2563A8",
+            "blue_lite":  "#3D7EC6",
+            "row_alt":    "#EEF4FB",
+            "green":      "#1A6B37",
+            "ozet_bg":    "#F4F7FC",
+            "ozet_head":  "#2563A8",
+            "border":     "#AECBE8",
+            "label":      "#6B7D8F",
+            "value":      "#1A3558"
+        }
+    }
+}
